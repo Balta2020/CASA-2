@@ -1,0 +1,792 @@
+#EXTM3U
+#EXTINF:-1, FIFA+
+https://is.gd/7PhGkV?5e20b730f2f8d5003d739db7-66628d4a8dfc36b8c8a399c4.m3u8
+#EXTINF:-1, TOP BARCELONA 
+https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaspanish-rakutenes/playlist.m3u8
+#EXTINF:-1, REAL MADRID TV 
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+#EXTINF:-1, ESPN SUR
+http://200.59.188.3:8000/play/a03i
+#EXTINF:-1, ESPN 1 CHILE
+http://152.230.229.66:8000/play/a01k/index.m3u8
+#EXTINF:-1, ESPN CARIBE
+http://tvmate.icu:8080/nCqH8t/631017/66372
+#EXTINF:-1,  ESPN 2 SUR
+http://181.189.241.114:5050/play/a0q3
+#EXTINF:-1,  ESPN 2 USA
+http://fl3.moveonjoy.com/ESPN_2/index.m3u8
+#EXTINF:-1,  ESPN 2 CARIBE 
+http://lb53.xxip9.top:25461/nCqH8t/631017/99623
+#EXTINF:-1, ESPN  3 SUR
+http://181.189.241.114:5050/play/a032
+#EXTINF:-1, ESPN  4 SUR
+http://181.189.241.114:5050/play/a0po
+#EXTINF:-1, ESPN 5 SUR
+http://181.189.241.114:5050/play/a051
+#EXTINF:-1, ESPN 6 SUR
+http://181.189.241.114:5050/play/a0pq
+#EXTINF:-1, ESPN 7 SUR
+http://181.189.241.114:5050/play/a0bw
+#EXTINF:-1, ESPN PREMIUN 
+http://152.230.229.66:8000/play/a00g/index.m3u8
+#EXTINF:-1, ESPN DEPORTES 
+https://x4-cdnnew.newkso.ru/x4-cdn/mono86/mono.m3u8
+#EXTINF:-1, ESPN  MX 
+http://158.51.120.50:80/auth/4v0Rc0jbJr9DnQbOXOMlgQDMRlo52xWJWNuCoAOBopcDY6GlJfk7F8I_uN8eQeuCQ-E-xJtwNd4yrriIlOQMMHO24oAtu0COVyWPdLsOF8va73dz0GQ_9EHo5sby1DRt
+#EXTINF:-1, ESPN 2 MX 
+http://fcluster.mytvxweb.com:8880/4118204/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, ESPN  3 MX 
+http://fcluster.mytvxweb.com:8880/4118205/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, ESPN  4 MX 
+http://fcluster.mytvxweb.com:8880/4118207/mpegts?token=h9TFgQpS5x
+#EXTINF:-1,ESPN 4 CENTRO
+http://177.93.46.163:8000/play/a01j
+#EXTINF:-1,ESPN 6 NORTE
+http://181.78.82.6:46090/play/a00w/index.m3u8
+#EXTINF:-1, TUDN 
+http://104.238.205.28:8989/278570_.m3u8
+#EXTINF:-1, TUDN USA
+http://tvmate.icu:8080/nCqH8t/631017/11885
+#EXTINF:-1, TUDN USA OP2
+http://tvlatino.club:2082/cope2024g/Uq9UBwL6XKqv/498187.ts
+#EXTINF:-1, DAZN FREE REWIE ENG
+https://top1-cdnnew.newkso.ru/top1-cdn/hLtmuJwAUR/mono.m3u8
+#EXTINF:-1, ARENA 1 PREMIUN 
+https://top1-cdnnew.newkso.ru/top1-cdn/GCWEk2XO4d/mono.m3u8
+#EXTINF:-1, UNIMAS
+http://104.238.205.28:8989/278737_.m3u8
+#EXTINF:-1, UNIVISION ESTE
+http://tvmate.icu:8080/nCqH8t/631017/15336
+#EXTINF:-1, CBS SPORTS 
+https://top1-cdnnew.newkso.ru/top1-cdn/GofEkFgpA9/mono.m3u8
+#EXTINF:-1, CBS SPORTS NETWORK 
+http://fl3.moveonjoy.com/CBS_SPORTS_NETWORK/index.m3u8 
+#EXTINF:-1, FS1 
+http://tvmate.icu:8080/nCqH8t/631017/1846
+#EXTINF:-1, FS2
+http://tvmate.icu:8080/nCqH8t/631017/1847
+#EXTINF:-1, SKY SPORTS +
+http://tvmate.icu:8080/nCqH8t/631017/137719
+#EXTINF:-1, TSN 1
+http://tvmate.icu:8080/nCqH8t/631017/57292
+#EXTINF:-1, TSN 2
+http://tvmate.icu:8080/nCqH8t/631017/16129
+#EXTINF:-1, TSN 3
+http://tvmate.icu:8080/nCqH8t/631017/10389
+#EXTINF:-1, TSN 4
+http://tvmate.icu:8080/nCqH8t/631017/16130
+#EXTINF:-1, TSN 5
+http://tvmate.icu:8080/nCqH8t/631017/16131
+#EXTINF:-1, RUSH SPORTS 
+http://tvmate.icu:8080/nCqH8t/631017/100043
+#EXTINF:-1, SPORTS MAX 2 CARIBE 
+http://tvmate.icu:8080/nCqH8t/631017/119471
+#EXTINF:-1, YES NETWORK 
+https://fl6.moveonjoy.com/YES_NETWORK/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1, TIGO SPORTS GUATE 
+http://ts2.tvcluboficial.com/ts/TigoSportsGT/_298607.ts
+#EXTINF:-1, TNT SPORTS 1 UK
+http://tvmate.icu:8080/nCqH8t/631017/53708
+#EXTINF:-1, TNT SPORTS 2 UK
+http://tvmate.icu:8080/nCqH8t/631017/53709
+#EXTINF:-1, TNT SPORTS 3 UK
+https://top1-cdnnew.newkso.ru/top1-cdn/ctskY0JwRz/mono.m3u8
+#EXTINF:-1, TNT SPORTS 4 UK
+https://top1-cdnnew.newkso.ru/top1-cdn/INm8nrbA0B/mono.m3u8
+#EXTINF:-1, FOX PREMIUN MÉXICO 
+http://104.238.205.28:8989/278599_.m3u8
+#EXTINF:-1, FOX SPORTS MX 
+http://fcluster.mytvxweb.com:8880/339142/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, FOX SPORTS 2 MX 
+http://fcluster.mytvxweb.com:8880/4118221/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, FOX SPORTS 3 MX 
+http://fcluster.mytvxweb.com:8880/4118222/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, FOX SPORTS AR
+http://fcluster.mytvxweb.com:8880/4118220/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, FOX SPORTS  2 ARG
+http://177.93.46.163:8000/play/a01a
+#EXTINF:-1, FOX SPORTS  3 ARG
+http://104.238.205.28:8989/278768_.m3u8
+#EXTINF:-1, FOX DEPORTES MX
+http://tvlatino.club:2082/cope2024g/Uq9UBwL6XKqv/513258.ts
+#EXTINF:-1, FOX DEPORTES USA
+http://tvlatino.club:2082/andres81/t9HPkTwnAghe/513258
+#EXTINF:-1, FOX DEPORTES OP2
+https://live-news-manifest.tubi.video/live-news-manifest/csm/extlive/tubiprd01,Fox-Sports-Espanol2.m3u8
+#EXTINF:-1, SPORT KLUB 
+https://top1-cdnnew.newkso.ru/top1-cdn/KRxtY27M1L/mono.m3u8
+#EXTINF:-1, SPORT KLUB 1
+https://top1-cdnnew.newkso.ru/top1-cdn/w7eQPnvRlc/mono.m3u8
+#EXTINF:-1, SPORT KLUB 2
+https://top1-cdnnew.newkso.ru/top1-cdn/kAOTjyQPfa/mono.m3u8
+#EXTINF:-1, SPORT KLUB 3
+https://esx1new.newkso.ru/esx1/primasportklub3/mono.m3u8
+#EXTINF:-1, LIGA MAX PERÚ 
+http://tvlatino.club:2082/andres81/t9HPkTwnAghe/549526
+#EXTINF:-1, LIGA MAX PERÚ OP2
+http://tvlatino.club:2082/andres81/t9HPkTwnAghe/512673.ts
+#EXTINF:-1, WIN+SPORTS 
+http://24.152.58.126:8000/play/a035
+#EXTINF:-1, BEINSPORT Ñ
+http://tvlatino.club:2082/andres81/t9HPkTwnAghe/513272
+#EXTINF:-1, BEINSPORT XTRA Ñ
+https://aegis-cloudfront-1.tubi.video/82c7f2de-f4ea-44a4-8200-069c5c0bb639/playlist.m3u8
+#EXTINF:-1, BEINSPORT XTRA USA
+https://bein-xtra-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1, TNT SPORTS ARGENTINA 
+http://tvlatino.club:2082/andres81/t9HPkTwnAghe/513290
+#EXTINF:-1, USA NETWORK 
+https://cors-proxy.cooks.fyi/https://streamer1.nexgen.bz/USA/index.m3u8
+#EXTINF:-1, DIRECTV 
+http://tvlatino.club:2082/cope2024g/Uq9UBwL6XKqv/513295.ts
+#EXTINF:-1, DIRECTV  OP2
+http://38.211.242.128:8001/play/a09s/index.m3u8
+#EXTINF:-1, DIRECTV  2
+http://tvlatino.club:2082/cope2024g/Uq9UBwL6XKqv/513297.ts
+#EXTINF:-1, DIRECTV  2 OP2
+http://38.211.242.128:8001/play/a05g/index.m3u8
+#EXTINF:-1, DIRECTV + 
+http://tvlatino.club:2082/cope2024g/Uq9UBwL6XKqv/536458.ts
+#EXTINF:-1, DIRECTV +  OP2
+http://38.211.242.128:8001/play/a05h/index.m3u8
+#EXTINF:-1,LA LIGA #INSIDE#
+https://d3bb58xoj568xi.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-don7i7nmbho0q/index.m3u8
+#EXTINF:-1, DEPORTES TVC
+http://190.92.10.66:4000/play/a008
+#EXTINF:-1, CLARO SPORTS MX 
+https://dai.google.com/linear/hls/event/yINISWAPQ0CPhPixe-40wQ/master.m3u8
+#EXTINF:-1, CANAL 5 MX
+https://cloud2.streaminglivehd.com:1936/8062/8062/playlist.m3u8
+#EXTINF:-1, TVC DEPORTES MX
+http://fcluster.mytvxweb.com:8880/4118272/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, GLOBO TV BRASIL 
+http://tvmate.icu:8080/nCqH8t/631017/21020
+#EXTINF:-1, GOL PERU 
+http://tvlatino.club:2082/cope2024g/Uq9UBwL6XKqv/536424.ts
+#EXTINF:-1, CHILE VISION DEPORTES 
+https://mdstrm.com/live-stream-playlist/6531749eaf244059b3ade17b.m3u8
+#EXTINF:-1, FUTV 
+http://ts2.tvcluboficial.com/ts/CR_Futv_HD/_421700.ts
+#EXTINF:-1, SOLO CALCIO 
+https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1, CHESPIRITO 24/7
+http://ts2.tvcluboficial.com/ts/Chespirito/_137578.ts
+#EXTINF:-1, BOB ESPONJA 24/7
+http://ts8.tvcluboficial.com/ts/BobEsponja/_209583.ts
+#EXTINF:-1, LOONEY TUNS 24/7
+http://ts2.tvcluboficial.com/ts/LooneyTunes/_40038.ts
+#EXTINF:-1, ZONA ANIME 
+http://animezonetv.net/hls/stream.m3u8
+#EXTINF:-1, EL CHAPULIN COLORADO
+http://ts2.tvcluboficial.com/ts/ChapulinColorado/_410628.ts
+#EXTINF:-1, TOM Y JERRY 
+http://ts2.tvcluboficial.com/ts/TomyJerry/_442298.ts
+#EXTINF:-1, COMEDIA CENTRAL 
+http://fcluster.mytvxweb.com:8880/4118185/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, OLD MUSIC
+https://cloud2.streaminglivehd.com:1936/8096/8096/playlist.m3u8
+#EXTINF:-1, CANTINA MEMORIES
+https://cloud2.streaminglivehd.com:1936/8106/8106/playlist.m3u8
+#EXTINF:-1, MEMORIE TROPICAL 
+https://cloud2.streaminglivehd.com:1936/8114/8114/playlist.m3u8
+#EXTINF:-1, ANGIENET TV
+https://servilive.com:3624/stream/play.m3u8
+#EXTINF:-1, MEMORIE FILM
+https://cloud2.streaminglivehd.com:1936/8116/8116/playlist.m3u8
+#EXTINF:-1, MEMORIE SERIES 
+https://cloud2.streaminglivehd.com:1936/8120/8120/playlist.m3u8
+#EXTINF:-1, MEMORIE CLASSIC 
+https://cloud2.streaminglivehd.com:1936/8122/8122/playlist.m3u8
+#EXTINF:-1, FESTIVA GO
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1274
+#EXTINF:-1, GIK TV MX
+https://pistream.ddns.net/hls/stream.m3u8
+#EXTINF:-1, BTA MUSIC 
+https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
+#EXTINF:-1, IQ CHANNEL 
+https://rtmp.info/iqtv/envivo/playlist.m3u8
+#EXTINF:-1, FUN TV 
+https://stream.gia.tv/giatv/giatv-funtvretro/funtvretro/playlist.m3u8
+#EXTINF:-1, ANIME FUN
+https://stream.gia.tv/giatv/giatv-FunTVEste/FunTVEste/playlist.m3u8
+#EXTINF:-1, KANADE TV
+https://xui-backend.energeek.cl/live/13/playlist.m3u8?username=deM0kanADeweB&password=iSfVDKDo2bn4
+#EXTINF:-1, CARTOON CLASSIC 
+https://stream.gia.tv/giatv/giatv-CartoonClasico/CartoonClasico/playlist.m3u8
+#EXTINF:-1, MEMORIE TOONS
+https://cloud2.streaminglivehd.com:1936/8104/8104/playlist.m3u8
+#EXTINF:-1, NICK CLASSIC 
+http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/5ddd7c348520b40009c347e2/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus
+#EXTINF:-1, KIDS ESPAÑOL 
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1297
+#EXTINF:-1, COCOVI TV KIDS
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6233
+#EXTINF:-1, BABY SHARK
+http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/619d5e6a093e7c0007489211/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus
+#EXTINF:-1, BIG TIME PELICULAS 
+https://jmp2.uk/sam-ESBC2700003T8.m3u8
+#EXTINF:-1, CANAL TEVE
+https://cloud2.streaminglivehd.com:1936/8110/8110/playlist.m3u8
+#EXTINF:-1, CANAL 2 ESV
+https://telecorporacion-es.cdn.vustreams.com/live/d3e259fa-736d-46b0-b1c9-71caf946ace9/live.isml/live.m3u8
+#EXTINF:-1, BAYRES TV
+https://streaming02.gbasat.com.ar:19360/bayrestv/bayrestv.m3u8
+#EXTINF:-1, UNISON TV MX
+https://stream.unison.mx/hls/unisontvatem.m3u8
+#EXTINF:-1, CANAL 3  ESV
+https://cloud2.streaminglivehd.com:1936/8048/8048/playlist.m3u8
+#EXTINF:-1, CANAL 4 MX
+https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8
+#EXTINF:-1, CANAL 4 CR
+https://alba-cr-repretel-c4.stream.mediatiquestream.com/index.m3u8
+#EXTINF:-1, LMS TV
+https://stream.gia.tv/giatv/giatv-canallms/canallms/playlist.m3u8
+#EXTINF:-1, BOLIVISION
+https://alba-bo-bolivision-bolivision.stream.mediatiquestream.com/index.m3u8
+#EXTINF:-1, GLOBAL TV PERÚ 
+https://live-evg1.tv360.bitel.com.pe/bitel/global/playlist.m3u8
+#EXTINF:-1, CANAL 6 CR
+https://alba-cr-repretel-c6.stream.mediatiquestream.com/index.m3u8
+#EXTINF:-1,  CANAL 6 GT
+https://stream.meteorito.cloud:1947/canal6/smil:canal6.smil/playlist.m3u8
+#EXTINF:-1,  CANAL 6 ESV
+https://telecorporacion.cdn.vustreams.com/live/b164ebe7-decf-4a5a-8aea-5bb56fb92dfc/live.isml/.m3u8
+#EXTINF:-1, AZTECA  7
+http://tvlatino.club:2082/Molly2024/8JE6zh8hGJv9/539954
+#EXTINF:-1, CINCO TV
+https://videostream.shockmedia.com.ar:19360/cincotv/cincotv.m3u8
+#EXTINF:-1, AZTECA DEPORTES 
+http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/65cf60d166eec80008724e6flivestitch/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus
+#EXTINF:-1, MULTIMEDIOS MX
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6608
+#EXTINF:-1, MULTIMEDIOS CR
+http://fcluster.mytvxweb.com:8880/4118177/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, DISTRITO COMEDIA 
+http://51.79.81.69:8080/live/f8f1c1bd2d0d4b62b70a72c8ac8db4c4/0b15f7ef43f749118fb2edf73017f129/55.m3u8
+#EXTINF:-1, CANAL 9 ARG
+https://stream.arcast.live/ahora/ahora/playlist.m3u8
+#EXTINF:-1, CANAL 4 SV
+https://esx1new.newkso.ru/esx1/primacanal4salvador/mono.m3u8
+#EXTINF:-1, CANAL 4 SV OP2
+http://38.180.133.31:8000/play/a0y5/index.m3u8
+#EXTINF:-1, TCS+ 
+https://telecorporacion.cdn.vustreams.com/live/19b307cf-3f2d-44cb-bce6-0fd65365c56a/live.isml/live.m3u8
+#EXTINF:-1, HISPANIA TV PARAGUAY 
+https://www.streaming507.net:19360/hispaniamediatv/hispaniamediatv.m3u8
+#EXTINF:-1, WOW TV 
+https://cdn.elsalvadordigital.com:1936/wowtv/smil:wowtv.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1, CANAL 10 DURANGO 
+https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8
+#EXTINF:-1, TV PUBLICA ARG
+http://tvlatino.club:2082/andres81/t9HPkTwnAghe/405928
+#EXTINF:-1, CANAL 34 SJUAN ARG
+https://streamyes.alsolnet.com/canal34hd/live/playlist.m3u8
+#EXTINF:-1, MULTIVISION
+https://videostream.shockmedia.com.ar:19360/multivisioncable/multivisioncable.m3u8
+#EXTINF:-1, CANAL IPE  PERÚ 
+https://cdnhd.iblups.com/hls/3f2cb1658d114f2693eff18d83199e67.m3u8
+#EXTINF:-1, CANAL DE LAS ESTRELLAS 
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+#EXTINF:-1, TELEMUNDO LOS ANGELES 
+https://amg00884-nbcuniversal-nbctelemundowest-xumo-xc0n5.amagi.tv/playlist.m3u8
+#EXTINF:-1, TELEMUNDO 51
+https://nbcu-telemundoflorida-firetv.amagi.tv/playlist1080.m3u8
+#EXTINF:-1, TELEMUNDO TEXAS 
+https://amg00884-nbcuniversal-nbctelemundotexas-xumo-eeb56.amagi.tv/playlist.m3u8
+#EXTINF:-1, TELEMUNDO PUERTO RICO
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
+#EXTINF:-1, R C N
+http://tvmate.icu:8080/nCqH8t/631017/78694
+#EXTINF:-1, R C N OP 2
+http://ts2.tvcluboficial.com/ts/RCN/_130312.ts
+#EXTINF:-1, R C N OP 3
+http://181.189.241.114:5050/play/a0q7
+#EXTINF:-1, CARACOL TV
+https://stream.gia.tv/giatv/giatv-c1mayten/c1mayten/chunks.m3u8
+#EXTINF:-1, CARACOL  2
+http://tvmate.icu:8080/nCqH8t/631017/78700
+#EXTINF:-1, CARACOL 3
+https://stream.gia.tv/giatv/giatv-c2mayten/c2mayten/chunks.m3u8
+#EXTINF:-1, CARACOL 4
+http://181.189.241.114:5050/play/a0q8
+#EXTINF:-1, LATINA PERÚ 
+https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8
+#EXTINF:-1, CHILEVISION 
+http://tvmate.icu:8080/nCqH8t/631017/164884
+#EXTINF:-1, AGUACATE TV
+https://streamtv.intervenhosting.net:3040/hybrid/play.m3u8
+#EXTINF:-1,  SANTIAGO TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=12984
+#EXTINF:-1, NEO TV ARG
+https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
+#EXTINF:-1, CANAL MAS TELEVISION
+https://movil.ejeserver.com/live/teledoradahd.m3u8
+#EXTINF:-1, HISTORY CHANNEL 
+https://cors-proxy.cooks.fyi/https://streamer1.nexgen.bz/HISTORY/index.m3u8
+#EXTINF:-1, HISTORY 2
+https://cors-proxy.cooks.fyi/https://streamer1.nexgen.bz/HISTORY2/index.m3u8
+#EXTINF:-1, NATGEO 
+http://tvlatino.club:2082/andres81/t9HPkTwnAghe/341992
+#EXTINF:-1, NATGEO MUNDO
+http://198.204.229.138:8080/Molly2024/8JE6zh8hGJv9/518437?token=SRJQUEJeRw4bCQFRUgRWUVUEVAUDBFBcB1IGXQAHUQEKA1tVCFQDAwoSFUFFQkAEBQ85XAIQCQ0HC1BWVU1DTUFVSm5YUkcOGwgIUQUBEE1GFg9YAxAJCQEHUlVUWVIABBwaQVhSRw5XRVUPGhRXGRAHFFsHXmxcU0UNBgdDW1ZHXFQdE1kLa11VVAJYUhBbRlNEGURbQEgUCUYoFw0VUVFRWl1UFiFRGXhWDVJDQAAXQEoXBFtHSldHAUdYDxRUXhwaUl5DC0BLSRtZFH58Q0hAA00SV11LX1wKR1hDFUsQHBpYQmkXUUpESwZXW1cTRlhEBUQeEVVXSzsGDQ8PXVFEUV5fRUcOGwMbTxRbXQ8NFglHOUJaXBQJChAODRw=
+#EXTINF:-1, LOVE NATURE
+http://tvlatino.club:2082/andres81/t9HPkTwnAghe/289937
+#EXTINF:-1, AMA EL PLANETA 
+https://jmp2.uk/sam-ESBC4700002TD.m3u8
+#EXTINF:-1, ANIMAL PLANET 
+http://fcluster.mytvxweb.com:8880/4118161/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, ESTRELLA  TV
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5cf0622da00ca1e2f6fac712/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c28a355-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=73f1f3b5-9aab-48b7-b385-cc16a962802a
+#EXTINF:-1, ESTRELLA  TV CINE
+https://tinyurl.com/y7u5685s?.m3u8
+#EXTINF:-1, MEGA CINE TV
+https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
+#EXTINF:-1, TELEMAS HD
+https://cp.panelchs.com:1936/8066/8066/playlist.m3u8
+#EXTINF:-1, PELICULAS 
+https://cloud2.streaminglivehd.com:1936/8048/8048/playlist.m3u8
+#EXTINF:-1, PELICULAS 
+https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8
+#EXTINF:-1, DIAMAS TV
+https://cloud2.streaminglivehd.com:1936/8026/8026/playlist.m3u8
+#EXTINF:-1, ENTERTAINMENT PLAY
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=12966
+#EXTINF:-1, RUNTIME CINE
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6118
+#EXTINF:-1, RUNTIME CINE
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6112
+#EXTINF:-1, RUNTIME CINE
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6126
+#EXTINF:-1, RUNTIME CINE
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2154
+#EXTINF:-1, RUNTIME CINE&SERIES 
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6114
+#EXTINF:-1, RUNTIME INVESTIGACIÓN 
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6130
+#EXTINF:-1, DORAMAS
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6300
+#EXTINF:-1, DORAMAS 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6336
+#EXTINF:-1, RAKUTEN VIKI 
+https://newidco-rakutenviki-3-mx.lg.wurl.tv/playlist.m3u8
+#EXTINF:-1,  CINDIE TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6512
+#EXTINF:-1, ZAS TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13012
+#EXTINF:-1, LUNA TV RD
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13013
+#EXTINF:-1, AZTECA INTERNACIONAL 
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13032
+#EXTINF:-1, ADN40
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13136
+#EXTINF:-1, KOREA CHANNEL 
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13037
+#EXTINF:-1, KOREA CHANNEL 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13048
+#EXTINF:-1, KOREA CHANNEL 3
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13050
+#EXTINF:-1,  CINE ACCIÓN 
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5d8d164d92e97a5e107638d2/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=5d8d164d92e97a5e107638d2&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=904&terminate=false&userId=
+#EXTINF:-1, PELICULAS 2
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60fb2f47c133270007327375/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a9f24-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=8f7b47b7-a2d8-4c61-847a-02818046001b
+#EXTINF:-1, NEXXO TV 
+https://cdn3.streamgato.us:3938/live/nexxotvlive.m3u8
+#EXTINF:-1, SÉPTIMO ARTE
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5cf96b1c4f1ca3f0629f4bf0/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b8987-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=1202ea23-d955-4016-bac1-563ea6638683
+#EXTINF:-1, COLOR VISION RD
+http://tvlatino.club:2082/andres81/t9HPkTwnAghe/529455
+#EXTINF:-1, STAR CHANNEL 
+http://200.60.124.19:29000/play/a01r/index.m3u8
+#EXTINF:-1, SONY MOVIES
+https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
+#EXTINF:-1, SONY CHANNEL 
+https://fl3.moveonjoy.com/Sony_Movie_Channel/index.m3u8
+#EXTINF:-1, PELICULAS 3
+https://cp.panelchs.com:1936/8108/8108/playlist.m3u8
+#EXTINF:-1, TREINTONES 5
+https://cloud2.streaminglivehd.com:1936/8046/8046/playlist.m3u8
+#EXTINF:-1, CINE CANAL
+http://tvlatino.club:2082/andres81/t9HPkTwnAghe/554177
+#EXTINF:-1, CINEMAX
+http://51.79.81.69:8080/live/433b64850bfd490d82b344df534af410/e7cdde47b8ff496d83c5e1d34ec2d093/4.m3u8
+#EXTINF:-1, FX
+http://45.235.37.254/fxchd/index.m3u8
+#EXTINF:-1, SPACE 
+http://45.235.37.254/spacehd/index.m3u8
+#EXTINF:-1, GOLDEN 
+http://45.235.37.254/goldenhd/index.m3u8
+#EXTINF:-1, GOLDE PREMIER 
+http://tvlatino.club:2082/andres81/t9HPkTwnAghe/554188
+#EXTINF:-1,HBO 
+http://51.79.81.69:8080/live/d06b788200344b8ba9b63705f2feff86/b51eda5af06a4f36851a6ac81b8e225d/6.m3u8
+#EXTINF:-1,HBO2
+http://51.79.81.69:8080/live/cf443bd5c1c64d4f91dc834a9ca72443/b1893b5510294aa5802a77e4123642f2/5.m3u8
+#EXTINF:-1,HBO MAX
+http://51.79.81.69:8080/live/9dc0d4dec2d142bfa4d00d30ad7be6e0/1e0c45c0d1a24cde88647d0d9c2b896e/3.m3u8
+#EXTINF:-1,HBO2 OP2
+http://190.60.37.154:45000/play/a052/index.m3u8
+#EXTINF:-1, HBO FAMILY 
+http://51.79.81.69:8080/live/ffaeb25c809f4b6b9dd250982a448fd2/5f5191e5599e4ad58ad3699498f018cd/7.m3u8
+#EXTINF:-1, HBO+
+http://51.79.81.69:8080/live/0612606c4df540d888f2b6ba90e3af26/14da04ca6bde4d99b7886dc9d7cb8040/8.m3u8
+#EXTINF:-1, AMC 
+https://amc-amcespanol-1-us.tablo.wurl.tv/playlist.m3u8
+#EXTINF:-1, CINE FAMILIAR
+http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/5dd6ddb30a1d8a000908ed4c/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus
+#EXTINF:-1, DE PELICULA 
+https://cloudvideo.servers10.com:8081/8108/index.m3u8
+#EXTINF:-1, MOVIE SPHERE ESPAÑOL 
+https://amg00353-lionsgatestudio-moviespheremexico-runtimelatam-n6pue.amagi.tv/playlist/amg00353-lionsgatestudio-moviespheremexico-runtimelatam/playlist.m3u8
+#EXTINF:-1, SUPER CHANNEL MX
+https://servilive.com:3263/live/channel12live.m3u8
+#EXTINF:-1, TELE YUCATAN
+https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8
+#EXTINF:-1, HIT TV
+https://eu1.servers10.com:8081/8228/index.m3u8
+#EXTINF:-1, HCH 
+http://tvlatino.club:2082/Cabezudo61/3h3JgfUy4jZA/229380.ts
+#EXTINF:-1, HCH  OP2
+https://live2.eu-north-1a.cf.dmcdn.net/sec2(yai-Jpo2m-gaf1lere-kz__2eSdD2k5HaQsY34eR_pE68hCIzMm2HA4Kz7GaWw7FRYGbVw4lvnHEiy0LKrdDgAGZGjXuE-S5ODlebW5tk9eytHGKuB6kjv6GBP4-ztbU)/cloud/3/x81za5c/s/live-720.m3u8#cell=lcf2-eu-north-1a
+#EXTINF:-1, TSI
+https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8
+#EXTINF:-1, CANAL 5
+https://mdstrm.com/live-stream-playlist/6287fda8ea3b8b397d1ca2ed.m3u8
+#EXTINF:-1, TEN CANAL 10
+https://live.eu-north-1b.cf.dmcdn.net/sec2(vVchkXfO9Yx5t286-XmoGaArRCzdbg-aRiS1o8h4QcMhSz80-fY5Juc1RpJ5bsSzMRnsSd1lzweM4J18naX821HBJYQcRnV3KtDDw-j0KfKKY5kYKBKfr87xTqQxDbq3)/dm/3/x8uk5ou/s/live-380.m3u8#cell=lcf-eu-north-1b
+#EXTINF:-1, TEN CANAL 10 OP2
+http://tvlatino.club:2082/andres81/t9HPkTwnAghe/229377.ts
+#EXTINF:-1, CANAL 11
+https://jireh-3-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/canal11hn/livestream0/chunks.m3u8?dpssid=b262599963068101c6e0e3f0&sid=ba5t1l1xb260578442968101c6e0e3ec&ndvc=1
+#EXTINF:-1, CANAL 11 OP2
+https://tinyurl.com/4z3cwea2?.m3u8
+#EXTINF:-1, TELEPROGRESO
+https://tv.webmedialive.com/teleprogreso2/live/chunks.m3u8
+#EXTINF:-1, LITORAL ATLÁNTICO 
+https://cdn4.streamgato.us:3595/live/litoralhdlive.m3u8
+#EXTINF:-1, TELE MÁS HN
+https://viewhn.com/telemas/live/playlist.m3u8
+#EXTINF:-1, CEIBA VISION 
+https://live20.bozztv.com/dvrfl03/hondu/hondu-ceibavisionhd/index.m3u8
+#EXTINF:-1, ALCASIAS TV
+https://s.emisoras.tv:8081/atv/tracks-v1a1/mono.m3u8
+#EXTINF:-1, CANAL 27 HN
+https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8
+#EXTINF:-1, PURINGLA TV HN
+https://stmv1.srvif.com/puringla/puringla/playlist.m3u8
+#EXTINF:-1, LENCA TV
+https://lencatelevision.com/hls/stream.m3u8
+#EXTINF:-1,TVCENTRO HN
+https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8
+#EXTINF:-1, PARADISE TV HN
+https://s2.tvdatta.com:3840/live/paradisetvlive.m3u8
+#EXTINF:-1, CANAL 6 COSTA RICA 
+https://alba-cr-repretel-c6.stream.mediatiquestream.com/index.m3u8
+#EXTINF:-1, ONDA TELEVISION 
+https://cloudvideo.servers10.com:8081/8116/index.m3u8
+#EXTINF:-1, TELEMETROPOLIS 1
+https://5e85d90130e77.streamlock.net/6028/6028/playlist.m3u8
+#EXTINF:-1, TELEMETROPOLIS 2
+https://5e85d90130e77.streamlock.net/6014/6014/playlist.m3u8
+#EXTINF:-1, CANAL MILENIO 
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6372
+#EXTINF:-1, PELICULAS  4
+https://cp.panelchs.com:1936/8108/8108/playlist.m3u8
+#EXTINF:-1, PLANETA TV
+https://live.obslivestream.com/planetatv/index.m3u8
+#EXTINF:-1, W TV
+https://cloudvideo.servers10.com:8081/8130/index.m3u8
+#EXTINF:-1, TELE CUCUTR
+https://cp.panelchs.com:1936/8128/8128/playlist.m3u8
+#EXTINF:-1, AURORA FILM GT
+https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
+#EXTINF:-1, TELECOSTA GT
+https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8
+#EXTINF:-1,  TELECIBAO RD
+https://vdo2.streamgato.us:3713/live/telecibaotvlive.m3u8
+#EXTINF:-1, VISION TV GT
+https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
+#EXTINF:-1, TELE CINCO ARG
+https://videohd.live:19360/8016/8016.m3u8
+#EXTINF:-1, VIVO TV URUGUAY 
+https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
+#EXTINF:-1, CINE PREMIER 
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5cf968040ab7d8f181e6a68b/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c27e000-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=a7f04239-fee6-40d2-9e5e-6893a6d330ec
+#EXTINF:-1, CINE
+https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
+#EXTINF:-1, COSTA RICA CHANNEL 
+https://video0.rogohosting.com:19360/8006/8006.m3u8
+#EXTINF:-1, REPRETEL 
+http://38.180.133.31:8000/play/a0ol/index.m3u8
+#EXTINF:-1,NOSARA TV CR
+https://acceso.radiosportstv.online:3430/hybrid/play.m3u8
+#EXTINF:-1, GARAVITO TV CR
+https://raw.githubusercontent.com/jonalinuxdev/auto-m3u-updater/refs/heads/main/bak_list.m3u
+#EXTINF:-1, GH TELEVISION  RD
+https://tv.ghtelevision.com:3018/live/ghtelevisionlive.m3u8
+#EXTINF:-1, XTRA TV
+https://cnn.essastream.com:3387/live/xtratvlive.m3u8
+#EXTINF:-1, NICOYA TV CR
+https://59ef525c24caa.streamlock.net/nicoyatv/nicoyatv/playlist.m3u8
+#EXTINF:-1, TELECOLOR 
+http://tvlatino.club:2082/Molly2024/8JE6zh8hGJv9/554794
+#EXTINF:-1, FMH MOVIES
+http://tvlatino.club:2082/Molly2024/8JE6zh8hGJv9/523377
+#EXTINF:-1, PELICULAS 5
+https://cloudvideo.servers10.com:8081/8234/index.m3u8
+#EXTINF:-1, IDEAL TV
+https://cloud5.idealtv.net/hls/live.m3u8
+#EXTINF:-1, GENT TV
+https://cdnhd.iblups.com/hls/20HQGYYDF9.m3u8
+#EXTINF:-1, NITIDA TV RD
+https://ed18ov.live.opencaster.com/bznudxxdtppv/index.m3u8
+#EXTINF:-1, LATINA PERÚ 
+https://jireh-5-hls-video-us-isp.dps.live/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/latina/livestream0/chunks.m3u8?dpssid=b22790563776810134f44194&sid=ba5t1l1xb215491496086810134f44191&ndvc=1
+#EXTINF:-1, MEGA CHILE 
+http://tvmate.icu:8080/nCqH8t/631017/164883
+#EXTINF:-1, RN TELEVISION PERÚ 
+https://videoserver.tmcreativos.com:19360/rnyurimaguas/rnyurimaguas.m3u8
+#EXTINF:-1,  ECUAVISA
+https://jireh-5-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/ecuavisa/livestream0/chunks.m3u8?dpssid=b21327417672681013da13c16&sid=ba5t1l1xb21362153086681013da13c13&ndvc=1
+#EXTINF:-1, ECUADOR TV
+https://samson.streamerr.co:8081/shogun/tracks-v1a1/mono.m3u8
+#EXTINF:-1, CANAL 4 URUGUAY 
+http://tvmate.icu:8080/nCqH8t/631017/164923
+#EXTINF:-1, PANAMERICANA 
+http://200.60.124.19:29000/play/a04s/index.m3u8
+#EXTINF:-1, AMÉRICA TV PERÚ 
+https://live-evg1.tv360.bitel.com.pe/bitel/americatv/playlist.m3u8
+#EXTINF:-1, A&E 
+http://fcluster.mytvxweb.com:8880/4118158/mpegts?token=h9TFgQpS5x
+#EXTINF:-1,DE PELICULA 
+http://fcluster.mytvxweb.com:8880/4118187/mpegts?token=h9TFgQpS5x
+#EXTINF:-1,DISCOVERY CHANNEL 
+http://fcluster.mytvxweb.com:8880/339115/mpegts?token=h9TFgQpS5x
+#EXTINF:-1,DISCOVERY H&H 
+http://fcluster.mytvxweb.com:8880/4118190/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, DISCOVERY ID 
+http://fcluster.mytvxweb.com:8880/339154/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, DISCOVERY KIDS 
+http://fcluster.mytvxweb.com:8880/4118192/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, DISCOVERY SCIENCE 
+http://fcluster.mytvxweb.com:8880/4118193/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, DISCOVERY TEATHER 
+http://fcluster.mytvxweb.com:8880/339120/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, DISCOVERY WORLD 
+http://fcluster.mytvxweb.com:8880/4118196/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, DISNEY CHANNEL 
+http://fcluster.mytvxweb.com:8880/4118197/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, DISNEY JR 
+http://fcluster.mytvxweb.com:8880/339124/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, DISTRITO COMEDIA 
+http://fcluster.mytvxweb.com:8880/339126/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, FILM & ARTS
+http://fcluster.mytvxweb.com:8880/4118209/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, FOOD NETWORK 
+http://fcluster.mytvxweb.com:8880/4118210/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, STAR CHANNEL 
+http://fcluster.mytvxweb.com:8880/4118212/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, START CHANNEL 2
+http://fcluster.mytvxweb.com:8880/4118215/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, DHE MOVIES 
+http://fcluster.mytvxweb.com:8880/4118216/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, HITS MOVISTAR 
+http://fcluster.mytvxweb.com:8880/4118219/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, FX
+http://fcluster.mytvxweb.com:8880/4118223/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, FX RETRO 
+http://fcluster.mytvxweb.com:8880/4118224/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, GOLDEN 
+http://fcluster.mytvxweb.com:8880/4118225/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, GOLDEN PLUS
+http://fcluster.mytvxweb.com:8880/4118226/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, GOLF 
+http://fcluster.mytvxweb.com:8880/4118228/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, HISTORY 
+http://fcluster.mytvxweb.com:8880/4118229/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, HISTORY 2
+http://fcluster.mytvxweb.com:8880/339151/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, HOLA TV
+http://fcluster.mytvxweb.com:8880/4118231/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, MTV 80'
+http://fcluster.mytvxweb.com:8880/4118232/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, TELEHITS 
+http://fcluster.mytvxweb.com:8880/4118235/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, MEXIQUENSE TV
+http://fcluster.mytvxweb.com:8880/4118237/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, CANAL 8 MULTIMEDIOS MX
+http://fcluster.mytvxweb.com:8880/4118240/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, NATGEO 
+http://fcluster.mytvxweb.com:8880/4118241/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, NATGEO WILD 
+http://fcluster.mytvxweb.com:8880/4118243/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, NICKELODEON 
+http://fcluster.mytvxweb.com:8880/4118244/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, NICKELODEON 2
+http://fcluster.mytvxweb.com:8880/4118245/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, NICK JR 
+http://fcluster.mytvxweb.com:8880/4118246/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, NICK TEEN 
+http://fcluster.mytvxweb.com:8880/4118247/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, PARAMOUNT 
+http://fcluster.mytvxweb.com:8880/4118249/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, TELEHIT MUSICA PLUS
+http://fcluster.mytvxweb.com:8880/4118260/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, AYM SPORTS 
+http://fcluster.mytvxweb.com:8880/4118252/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, SONY CHANNEL 
+http://fcluster.mytvxweb.com:8880/4118253/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, SPACE 
+http://fcluster.mytvxweb.com:8880/4118254/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, STUDIO UNIVERSAL 
+http://fcluster.mytvxweb.com:8880/4118256/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, USA CHANNEL 
+http://fcluster.mytvxweb.com:8880/4118257/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, BITME
+http://fcluster.mytvxweb.com:8880/4118263/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, TLC 
+http://fcluster.mytvxweb.com:8880/4118264/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, BANDAMAX 
+http://fcluster.mytvxweb.com:8880/4118265/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, TNT 
+http://fcluster.mytvxweb.com:8880/4118266/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, TOONCAST
+http://fcluster.mytvxweb.com:8880/4118268/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, ADULT SWING 
+http://fcluster.mytvxweb.com:8880/4118269/mpegts?token=h9TFgQpS5x
+
+#EXTINF:-1, TVE INTERNACIONAL 
+http://fcluster.mytvxweb.com:8880/4118274/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, UNIVISION 
+http://fcluster.mytvxweb.com:8880/4118275/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, UNIVERSAL CHANNEL 
+http://fcluster.mytvxweb.com:8880/4118276/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, UNIVERSAL CINEMA 
+http://fcluster.mytvxweb.com:8880/339192/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, CANAL DOMINICANO
+http://fcluster.mytvxweb.com:8880/4118515/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, CANAL 12 RD
+http://fcluster.mytvxweb.com:8880/4118516/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, TELEMUNDO 
+http://fcluster.mytvxweb.com:8880/4118520/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, SPORTSMAX PREMIER 
+http://fcluster.mytvxweb.com:8880/4118525/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, CINE INDIO OLT
+http://fcluster.mytvxweb.com:8880/4118548/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, AZTECA UNO 
+http://fcluster.mytvxweb.com:8880/339100/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, AZTECA 7
+http://fcluster.mytvxweb.com:8880/339101/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, CARTOON NETWORK 
+http://fcluster.mytvxweb.com:8880/339108/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, CINE CANAL 
+http://fcluster.mytvxweb.com:8880/339109/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, CINEMAX 
+http://fcluster.mytvxweb.com:8880/339110/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, E ENTERTAINMENT 
+http://fcluster.mytvxweb.com:8880/339127/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, GOUROMET
+http://fcluster.mytvxweb.com:8880/339128/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, PELICULAS 
+http://fcluster.mytvxweb.com:8880/339137/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, IMAGEN TV MX
+http://fcluster.mytvxweb.com:8880/339152/mpegts?token=h9TFgQpS5x
+#EXTINF:-1,  V  MOVIES 
+http://fcluster.mytvxweb.com:8880/339156/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, MOVIES 
+http://fcluster.mytvxweb.com:8880/339157/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, MTV 00
+http://fcluster.mytvxweb.com:8880/339160/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, MTV LIVE
+http://fcluster.mytvxweb.com:8880/339162/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, SPACE 
+http://fcluster.mytvxweb.com:8880/339175/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, EUROPA EUROPA 
+http://fcluster.mytvxweb.com:8880/339177/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, NOTICIAS + 
+http://fcluster.mytvxweb.com:8880/339134/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, CANAL 13 CULTURA CL
+https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
+#EXTINF:-1, CANAL 13 MAX CL
+http://coninfo.net:1935/13maxhd/live13maxtvnuevo/playlist.m3u8
+#EXTINF:-1, AMÉRICA TV ARGENTINA 
+https://raw.githubusercontent.com/MachineSystems/archived_m3u8/main/america_hls.m3u8
+#EXTINF:-1, NEXTV PANAMA 
+https://vcp8.myplaytv.com:1936/nextv/nextv/chunklist_w1648178914.m3u8
+#EXTINF:-1, TELENORTE
+https://627bb251f23c7.streamlock.net:444/TopRadioTV/TopRadioTV/playlist.m3u8
+#EXTINF:-1, TELEMAX RD
+https://vdo2.streamgato.us:3673/live/telemaxlive.m3u8
+#EXTINF:-1, PANC TV ARG
+https://panel.host-live.com:19360/20004/20004.m3u8
+#EXTINF:-1, RTQ QUERETARO 
+https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/chunklist.m3u8
+#EXTINF:-1, TVE INTERNACIONAL 
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_dvr_1080.m3u8
+#EXTINF:-1, LA 1 ESPAÑA 
+https://rtvelivestream-clnx.rtve.es/rtvesec/can/la1_can_main_720.m3u8
+#EXTINF:-1, LA 1 ESPAÑA  OP2
+https://dh6vo1bovy43s.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-x3gcl32l5ffq2/La_1_ES.m3u8
+#EXTINF:-1, LA 2 ESPAÑA 
+http://185.189.225.150:85/TV2/index.m3u8
+#EXTINF:-1, LA 2 ESPAÑA  OP2
+https://ztnr.rtve.es/ztnr/1688885.m3u8
+#EXTINF:-1, CUATRO ESPAÑA 
+http://185.189.225.150:85/CuatroHD/index.m3u8
+#EXTINF:-1, TELECINCO 
+https://dokko1new.newkso.ru/dokko1/premium532/mono.m3u8
+#EXTINF:-1, LA MEGA ESPAÑA 
+http://185.189.225.150:85/mega/index.m3u8
+#EXTINF:-1, TELEMADRID 
+https://telemadrid-23-secure2.akamaized.net/master.m3u8
+#EXTINF:-1, CANAL 2000 ESPAÑA 
+http://canal2000.berkano-systems.net/streaming/streams/canal2000.m3u8
+#EXTINF:-1, ITALIA UNO 
+https://esx1new.newkso.ru/esx1/primaitalia1/mono.m3u8
+#EXTINF:-1, HOLA PLAY 
+https://hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6433/master.m3u8
+#EXTINF:-1, MONARQUIAS
+https://jmp2.uk/sam-ESBD1400003QN.m3u8
+#EXTINF:-1, PLUTO TELEFE
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5de91cf02fc07c0009910465/master.m3u8?advertisingId=&appName=web&appVersion=5.4.0-03751b61882e52dadae8597d2215c0142b039e02&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=f354a4d6-9455-43c5-b1dc-937451d5c2fd&deviceMake=Android%20Browser&deviceModel=Android%20Browser&deviceType=web&deviceVersion=4.0&sid=0f6f4a5c-f300-43bc-b926-49419ffdc596
+#EXTINF:-1, GODDIE BOY
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13034
+#EXTINF:-1, COCINA FAMILIAR 
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12108&live=1
+#EXTINF:-1, MASCOTAS 
+https://the-pet-collective-international-es.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1, AKC DOG
+https://install.akctvcontrol.com/speed/broadcast/138/desktop-playlist.m3u8
+#EXTINF:-1, JUST FOR LAUGHS
+https://jmp2.uk/sam-ESBC2700008SK.m3u8
+#EXTINF:-1, ALWAYS FUNNY ESPAÑOL 
+https://c054f53413c54c1d9214a6156a264c0d.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-46-AFV_ES-PLEX/mt/plex/46/hls/master/playlist.m3u8?ads.plex_token=y4Rf78msRg4_dQbMaoax&ads.plex_id=5ef4e1b10d9ad000423c4421&ads.device_id=62274240-07e7-5d94-8dc8-ef68cf19e175&ads.dnt=0&ads.us_privacy=1---
+#EXTINF:-1, K I D S
+http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/5dd6dae8ce788b0009eaf77b/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus
+#EXTINF:-1, PITUFOS TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6611
+#EXTINF:-1, TRAILERS 
+https://jmp2.uk/sam-ESBC1700004PX.m3u8
+#EXTINF:-1, POCKER
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=5302
+#EXTINF:-1, NATURE SCAPE
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6236
+#EXTINF:-1, BILLAR 
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=5305
+#EXTINF:-1, RED NACIONAL DE NOTICIAS 
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=12986
+#EXTINF:-1,  CNN Ñ
+http://fcluster.mytvxweb.com:8880/4118184/mpegts?token=h9TFgQpS5x
+#EXTINF:-1, CARIBE DIRECTO
+http://tvmate.icu:8080/nCqH8t/631017/216085
+#EXTINF:-1, BBC ONE
+https://noviembre.queazified.co.uk/ee971134-115e-4418-8d1d-69dff7d4c6eb.m3u8
+#EXTINF:-1, BBC TWO
+https://streamer.nexyl.uk/69ef899e-8ca9-4537-9f1a-fe8b4216afbb.m3u8
+#EXTINF:-1, BBC THREE
+https://streamer.nexyl.uk/39290a19-b8dd-43ea-b8dc-081c37790f24.m3u8
+#EXTINF:-1, 4SEVEN 
+https://esx1new.newkso.ru/esx1/prima4seven/mono.m3u8
+#EXTINF:-1,  TNT USA
+https://cors-proxy.cooks.fyi/https://streamer1.nexgen.bz/TNT/index.m3u8
+#EXTINF:-1,  TBS USA
+https://fl6.moveonjoy.com/TBS/tracks-v1a1/mono.ts.m3u8
